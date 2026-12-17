@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Google Authenticator",
+    "description": "Two-step verification codes (TOTP): a left-sidebar panel with live codes, the authenticator tool, and a read-only bearer-token API for other applications, with account secrets kept in credential records.",
+    "detail": "docs/DETAIL.md"
+  }
+}

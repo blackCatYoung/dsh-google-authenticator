@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "谷歌身份验证器",
+    "description": "两步验证动态口令（TOTP）：左侧边栏面板实时显示口令，提供 authenticator 工具，并有 Bearer token 鉴权的只读对外接口供其他应用取码；账号密钥保存在凭据记录中。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

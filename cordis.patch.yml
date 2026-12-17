@@ -1,0 +1,21 @@
+# Bundle layer: DSH loads this file automatically when dsh-google-authenticator
+# is enabled.
+#
+# The row name must stay equal to the package name: the loader resolves
+# `<row name>/package.json` to find the Host half.
+#
+# `config` below is the shipped default. Change it here, override the row from
+# the profile's own cordis.patch.yml (a top-level row with the same `id`), or
+# edit the values from the bundle's page in the Plugins page of the Web UI.
+- insert:
+    - id: google-authenticator
+      name: 'dsh-google-authenticator'
+      config:
+        # Digits for accounts that do not declare their own.
+        defaultDigits: 6
+        # Seconds per code step for accounts that do not declare their own.
+        defaultPeriod: 30
+        # Accepted step distance in each direction when verifying a code.
+        driftWindow: 1
+        # Upper bound on stored accounts.
+        maxAccounts: 25
